@@ -1,0 +1,66 @@
+[
+  {
+    "file": "/workspace/test/basic_pick_place/85.hdf5",
+    "clip": "85.hdf5",
+    "hand": "right",
+    "mean_conf": 0.6339,
+    "T": 70,
+    "desc": "Pick up the green block from the table with the right hand and place it onto the yellow plate."
+  },
+  {
+    "file": "/workspace/test/basic_pick_place/262.hdf5",
+    "clip": "262.hdf5",
+    "hand": "right",
+    "mean_conf": 0.6279,
+    "T": 108,
+    "desc": "Pick up the white domino from the metal table with the right hand and place it in the white dustpan."
+  },
+  {
+    "file": "/workspace/test/basic_pick_place/89.hdf5",
+    "clip": "89.hdf5",
+    "hand": "left",
+    "mean_conf": 0.6271,
+    "T": 89,
+    "desc": "Pick up a yellow spoon from the table and place it in the sweeper."
+  },
+  {
+    "file": "/workspace/test/basic_pick_place/226.hdf5",
+    "clip": "226.hdf5",
+    "hand": "right",
+    "mean_conf": 0.6266,
+    "T": 100,
+    "desc": "Pick up the yellow block from the table with the right hand and place it onto the green plate."
+  },
+  {
+    "file": "/workspace/test/basic_pick_place/258.hdf5",
+    "clip": "258.hdf5",
+    "hand": "right",
+    "mean_conf": 0.6219,
+    "T": 123,
+    "desc": "Pick up a white cube block from the table and place it in the blue bowl."
+  },
+  {
+    "file": "/workspace/test/basic_pick_place/184.hdf5",
+    "clip": "184.hdf5",
+    "hand": "right",
+    "mean_conf": 0.6154,
+    "T": 67,
+    "desc": "Pick up the yellow fry from the table with the right hand and place it into the red cup."
+  },
+  {
+    "file": "/workspace/test/basic_pick_place/192.hdf5",
+    "clip": "192.hdf5",
+    "hand": "right",
+    "mean_conf": 0.6143,
+    "T": 125,
+    "desc": "Pick up the blue dice from the table with the right hand and place it in the blue bowl."
+  },
+  {
+    "file": "/workspace/test/basic_pick_place/135.hdf5",
+    "clip": "135.hdf5",
+    "hand": "right",
+    "mean_conf": 0.6129,
+    "T": 138,
+    "desc": "Pick up the white domino from the metal table with the right hand and place it in the white dustpan."
+  }
+]
